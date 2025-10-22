@@ -1,0 +1,553 @@
+Uddannelse: Elektriker  | Region: Sjælland
+===========================================
+
+1. Virksomhedsnavn: Nordic Sugar A/S Nykøbing | Email: nykobing.sugar@nordicsugar.com | Telefon: 54883300.0 | Postdistrikt: 4800
+2. Virksomhedsnavn: Nordic Sugar A/S Nykøbing | Email: nykobing.sugar@nordicsugar.com | Telefon: 54883300.0 | Postdistrikt: 4800
+3. Virksomhedsnavn: 2M EL-INSTALLATION A/S | Email: ap@fredensborg-vvs.dk | Postdistrikt: 2730
+4. Virksomhedsnavn: 2M EL-INSTALLATION A/S | Email: ap@fredensborg-vvs.dk | Postdistrikt: 2730
+5. Virksomhedsnavn: A.A. EL-CENTER A/S | Email: post@aa-elcenter.dk | Telefon: 43450221.0 | Postdistrikt: 2605
+6. Virksomhedsnavn: AB-ELCO A/S | Email: info@ab-elco.dk | Telefon: 57610111.0 | Postdistrikt: 4100
+7. Virksomhedsnavn: AB-ELCO A/S | Email: info@ab-elco.dk | Telefon: 57610111.0 | Postdistrikt: 4100
+8. Virksomhedsnavn: ACTAS A/S - Hårlev | Email: haarlev@actas.dk | Telefon: 70265858.0 | Postdistrikt: 4652
+9. Virksomhedsnavn: ACTAS A/S - Hårlev | Email: haarlev@actas.dk | Telefon: 70265858.0 | Postdistrikt: 4652
+10. Virksomhedsnavn: ACTAS A/S - København | Email: kontor@actas.dk | Telefon: 70265858.0 | Postdistrikt: 2600
+11. Virksomhedsnavn: ACTAS A/S - København | Email: kontor@actas.dk | Telefon: 70265858.0 | Postdistrikt: 2600
+12. Virksomhedsnavn: ADM v/Torben Due Berthelsen | Email: ADM@htts.dk | Telefon: 22448095.0 | Postdistrikt: 3000
+13. Virksomhedsnavn: ADM v/Torben Due Berthelsen | Email: ADM@htts.dk | Telefon: 22448095.0 | Postdistrikt: 3000
+14. Virksomhedsnavn: AJ Sikring og Teknik ApS | Email: info@ajsikring.dk | Telefon: 70266070.0 | Postdistrikt: 4000
+15. Virksomhedsnavn: AJ Sikring og Teknik ApS | Email: info@ajsikring.dk | Telefon: 70266070.0 | Postdistrikt: 4000
+16. Virksomhedsnavn: AK Electric ApS | Email: ak@ak-electric.dk | Postdistrikt: 4300
+17. Virksomhedsnavn: Aktiv El A/S | Email: aktivel@aktivel.dk | Telefon: 54950300.0 | Postdistrikt: 4800
+18. Virksomhedsnavn: AKTIV-EL A/S | Email: aktivel@aktivel.dk | Telefon: 54950316.0 | Postdistrikt: 4900
+19. Virksomhedsnavn: AKTIV-EL A/S | Email: aktivel@aktivel.dk | Telefon: 54950316.0 | Postdistrikt: 4900
+20. Virksomhedsnavn: ALFA LAVAL NAKSKOV A/S | Email: alfalaval.nakskov@aflalaval.com | Telefon: 70204900.0 | Postdistrikt: 4900
+21. Virksomhedsnavn: AMSTRUP SIKRING ApS | Email: info@0-20.dk | Telefon: 70260265.0 | Postdistrikt: 3050
+22. Virksomhedsnavn: Andel Holding A/S | Email: kommunikation@andel.dk | Telefon: 70292900.0 | Postdistrikt: 4690
+23. Virksomhedsnavn: Andel Holding A/S | Email: kommunikation@andel.dk | Telefon: 70292900.0 | Postdistrikt: 4690
+24. Virksomhedsnavn: Andel Lumen A/S | Email: seas-nve@seas-nve.dk | Telefon: 70292900.0 | Postdistrikt: 2750
+25. Virksomhedsnavn: Andel Lumen A/S | Email: seas-nve@seas-nve.dk | Telefon: 70292900.0 | Postdistrikt: 2750
+26. Virksomhedsnavn: APJ EL ANLÆG A/S | Email: info@apjel.dk | Telefon: 44916911.0 | Postdistrikt: 2860
+27. Virksomhedsnavn: APJ EL ANLÆG A/S | Email: info@apjel.dk | Telefon: 44916911.0 | Postdistrikt: 2860
+28. Virksomhedsnavn: Aut.el-installatør Jørn Lundsgaard v/Lars Lundsgaard | Email: info@lundsgaard-el.dk | Postdistrikt: 3000
+29. Virksomhedsnavn: Aut.el-installatør Jørn Lundsgaard v/Lars Lundsgaard | Email: info@lundsgaard-el.dk | Postdistrikt: 3000
+30. Virksomhedsnavn: autoriseret el installatør peter philipsen | Email: peterfphilipsen@hotmail.com | Postdistrikt: 1720
+31. Virksomhedsnavn: autoriseret el installatør peter philipsen | Email: peterfphilipsen@hotmail.com | Postdistrikt: 1720
+32. Virksomhedsnavn: BAGGER LÅSE & ALARM A/S | Email: bagger@bagger-laase.dk | Telefon: 58528565.0 | Postdistrikt: 4200
+33. Virksomhedsnavn: BAGGER LÅSE & ALARM A/S | Email: bagger@bagger-laase.dk | Telefon: 58528565.0 | Postdistrikt: 4200
+34. Virksomhedsnavn: Bagger Låse & Alarm A/S | Email: bagger@bagger-laase.dk | Telefon: 38797979.0 | Postdistrikt: 2750
+35. Virksomhedsnavn: Bagger Låse & Alarm A/S | Email: bagger@bagger-laase.dk | Telefon: 38797979.0 | Postdistrikt: 2750
+36. Virksomhedsnavn: BB ELEKTRIK ApS | Email: bjarkebrodersen@hotmail.com | Telefon: 22557777.0 | Postdistrikt: 3450
+37. Virksomhedsnavn: BB El Service ApS | Email: kbp@bb-el.dk | Telefon: 40321394.0 | Postdistrikt: 2730
+38. Virksomhedsnavn: BB El Service ApS | Email: kbp@bb-el.dk | Telefon: 40321394.0 | Postdistrikt: 2730
+39. Virksomhedsnavn: BISCA A/S | Email: biscainfo@bisca.com | Postdistrikt: 4780
+40. Virksomhedsnavn: BISCA A/S | Email: biscainfo@bisca.com | Postdistrikt: 4780
+41. Virksomhedsnavn: BMT EL ApS | Email: chr@bmt-byg.dk | Postdistrikt: 2770
+42. Virksomhedsnavn: BORNHOLMS ELEKTROMOTOR ApS | Email: info@bornholms-elektromotor.dk | Telefon: 56952371.0 | Postdistrikt: 3700
+43. Virksomhedsnavn: BORNHOLMS ELEKTROMOTOR ApS | Email: info@bornholms-elektromotor.dk | Telefon: 56952371.0 | Postdistrikt: 3700
+44. Virksomhedsnavn: BRAM EL & DATA ApS | Email: fb@bram-el.dk | Telefon: 39293262.0 | Postdistrikt: 2860
+45. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 4400
+46. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 4400
+47. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 3400
+48. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 3400
+49. Virksomhedsnavn: Bravida Danmark A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 2605
+50. Virksomhedsnavn: Bravida Danmark A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 2605
+51. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 2605
+52. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 2605
+53. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 4220
+54. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 4400
+55. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 4400
+56. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 2300
+57. Virksomhedsnavn: BRAVIDA DANMARK A/S | Email: info@bravida.dk | Telefon: 43221100.0 | Postdistrikt: 2300
+58. Virksomhedsnavn: Bro El-Service v/Anders Bro Andersen | Email: Broelservice@gmail.com | Telefon: 40741104.0 | Postdistrikt: 4684
+59. Virksomhedsnavn: Bro El-Service v/Anders Bro Andersen | Email: Broelservice@gmail.com | Telefon: 40741104.0 | Postdistrikt: 4684
+60. Virksomhedsnavn: Broen-El | Email: info@broen-el.dk | Telefon: 56381604.0 | Postdistrikt: 4100
+61. Virksomhedsnavn: Brovejen _ Masnedø | Email: nicole.camozzi@itineraspa.dk | Telefon: 53739840.0 | Postdistrikt: 4760
+62. Virksomhedsnavn: Brovejen _ Masnedø | Email: nicole.camozzi@itineraspa.dk | Telefon: 53739840.0 | Postdistrikt: 4760
+63. Virksomhedsnavn: Brødrene Christiansen El | Email: brdr@christiansen-el.dk | Telefon: 40348070.0 | Postdistrikt: 2860
+64. Virksomhedsnavn: Brødrene Christiansen El | Email: brdr@christiansen-el.dk | Telefon: 40348070.0 | Postdistrikt: 2860
+65. Virksomhedsnavn: BØTTCHER:FOG A/S | Email: firma@bottcherfog.dk | Telefon: 70203030.0 | Postdistrikt: 4000
+66. Virksomhedsnavn: CAEMBELL EL-ANLÆG ApS | Email: caembell@caembell.dk | Telefon: 33150714.0 | Postdistrikt: 2860
+67. Virksomhedsnavn: CAEMBELL EL-ANLÆG ApS | Email: caembell@caembell.dk | Telefon: 33150714.0 | Postdistrikt: 2860
+68. Virksomhedsnavn: Caverion Danmark A/S | Email: caverion.dk@caverion.com | Telefon: 44500600.0 | Postdistrikt: 2740
+69. Virksomhedsnavn: Caverion Danmark A/S | Email: caverion.dk@caverion.com | Telefon: 44500600.0 | Postdistrikt: 2740
+70. Virksomhedsnavn: CBM EL ApS | Email: cbm.cbmservice@gmail.com | Telefon: 29821990.0 | Postdistrikt: 2625
+71. Virksomhedsnavn: CBM EL ApS | Email: cbm.cbmservice@gmail.com | Telefon: 29821990.0 | Postdistrikt: 2625
+72. Virksomhedsnavn: CBRE Teknisk Servicepartner A/S - Greve | Email: tekniskservicepartner@cbre.com | Telefon: 99364480.0 | Postdistrikt: 2670
+73. Virksomhedsnavn: CBRE Teknisk Servicepartner A/S - Greve | Email: tekniskservicepartner@cbre.com | Telefon: 99364480.0 | Postdistrikt: 2670
+74. Virksomhedsnavn: CBRE Teknisk Servicepartner A/S - Nakskov | Email: intego@intego.dk | Telefon: 99364260.0 | Postdistrikt: 4900
+75. Virksomhedsnavn: CBRE Teknisk Servicepartner A/S - Nakskov | Email: intego@intego.dk | Telefon: 99364260.0 | Postdistrikt: 4900
+76. Virksomhedsnavn: CBRE Teknisk Servicepartner A/S - Nykøbing Falster | Email: intego@intego.dk | Telefon: 99364000.0 | Postdistrikt: 4800
+77. Virksomhedsnavn: CBRE Teknisk Servicepartner A/S - Nykøbing Falster | Email: intego@intego.dk | Telefon: 99364000.0 | Postdistrikt: 4800
+78. Virksomhedsnavn: CD AUTOMATION A/S | Email: info@cdautomation.dk | Telefon: 44974559.0 | Postdistrikt: 2750
+79. Virksomhedsnavn: CD AUTOMATION A/S | Email: info@cdautomation.dk | Telefon: 44974559.0 | Postdistrikt: 2750
+80. Virksomhedsnavn: CELF - Center for Erhvervsrettede uddannelser Lolland Falster | Email: celf@celf.dk | Telefon: 54888888.0 | Postdistrikt: 4800
+81. Virksomhedsnavn: Christophersen siden 1945 A/S | Email: info@jens-el.dk | Telefon: 32506565.0 | Postdistrikt: 2770
+82. Virksomhedsnavn: CITYTECH ApS | Email: jh@citytech.dk | Telefon: 26355340.0 | Postdistrikt: 2730
+83. Virksomhedsnavn: CL ELECTRIC A/S | Email: info@cl-el.dk | Telefon: 72228140.0 | Postdistrikt: 3400
+84. Virksomhedsnavn: CL ELECTRIC A/S | Email: info@cl-el.dk | Telefon: 72228140.0 | Postdistrikt: 3400
+85. Virksomhedsnavn: Connectric ApS | Email: azb@connectric.dk | Telefon: 31319121.0 | Postdistrikt: 2600
+86. Virksomhedsnavn: Connectric ApS | Email: azb@connectric.dk | Telefon: 31319121.0 | Postdistrikt: 2600
+87. Virksomhedsnavn: COOLTECH DANMARK A/S | Email: bogholderi@findan.dk | Telefon: 46150089.0 | Postdistrikt: 4652
+88. Virksomhedsnavn: COOLTECH DANMARK A/S | Email: bogholderi@findan.dk | Telefon: 46150089.0 | Postdistrikt: 4652
+89. Virksomhedsnavn: Coonect Aps | Email: aoz@wepower.dk | Telefon: 51842938.0 | Postdistrikt: 3600
+90. Virksomhedsnavn: Coonect Aps | Email: aoz@wepower.dk | Telefon: 51842938.0 | Postdistrikt: 3600
+91. Virksomhedsnavn: COOR SERVICE MANAGEMENT A/S | Email: hrdk@coor.com | Telefon: 44778888.0 | Postdistrikt: 2730
+92. Virksomhedsnavn: COOR SERVICE MANAGEMENT A/S | Email: hrdk@coor.com | Telefon: 44778888.0 | Postdistrikt: 2730
+93. Virksomhedsnavn: CO-RO A/S | Email: reception@co-ro.com | Telefon: 47365100.0 | Postdistrikt: 3600
+94. Virksomhedsnavn: CR ELECTRIC A/S | Email: lj@crelectric.dk | Telefon: 46190888.0 | Postdistrikt: 4000
+95. Virksomhedsnavn: CR ELECTRIC A/S | Email: lj@crelectric.dk | Telefon: 46190888.0 | Postdistrikt: 4000
+96. Virksomhedsnavn: Dahl Service ApS | Email: info@dahl-service.dk | Telefon: 39770202.0 | Postdistrikt: 2610
+97. Virksomhedsnavn: Dahl Service ApS | Email: info@dahl-service.dk | Telefon: 39770202.0 | Postdistrikt: 2610
+98. Virksomhedsnavn: DANISH CROWN A/S | Email: dcgage@danishcrown.com | Telefon: 89191919.0 | Postdistrikt: 3700
+99. Virksomhedsnavn: DANSK ALARM SIKRING ApS | Email: sq@danskalarmsikring.dk | Telefon: 36707000.0 | Postdistrikt: 4600
+100. Virksomhedsnavn: DANSK ALARM SIKRING ApS | Email: sq@danskalarmsikring.dk | Telefon: 36707000.0 | Postdistrikt: 4600
+101. Virksomhedsnavn: DANSK BELYSNINGS SERVICE A/S | Email: dbs@post5.tele.dk | Telefon: 43453544.0 | Postdistrikt: 2600
+102. Virksomhedsnavn: DANSK BELYSNINGS SERVICE A/S | Email: dbs@post5.tele.dk | Telefon: 43453544.0 | Postdistrikt: 2600
+103. Virksomhedsnavn: Dansk-Eltjek ApS | Email: hans.christianraboel@gmail.com | Telefon: 26131211.0 | Postdistrikt: 2840
+104. Virksomhedsnavn: Dansk-Eltjek ApS | Email: hans.christianraboel@gmail.com | Telefon: 26131211.0 | Postdistrikt: 2840
+105. Virksomhedsnavn: Dansk Sprinkler Teknik A/S | Email: info@dansksprinklerteknik.dk | Telefon: 88717112.0 | Postdistrikt: 2670
+106. Virksomhedsnavn: Dansk Sprinkler Teknik A/S | Email: info@dansksprinklerteknik.dk | Telefon: 88717112.0 | Postdistrikt: 2670
+107. Virksomhedsnavn: DANSK TAVLE TEKNIK A/S | Email: dtt@eltavler.dk | Telefon: 49266768.0 | Postdistrikt: 3000
+108. Virksomhedsnavn: DANSK TAVLE TEKNIK A/S | Email: dtt@eltavler.dk | Telefon: 49266768.0 | Postdistrikt: 3000
+109. Virksomhedsnavn: DELCO.DK ApS NETVÆRK-KOMMUNIKATION-INSTALLATION | Email: kenn@delco.dk | Telefon: 39559000.0 | Postdistrikt: 2860
+110. Virksomhedsnavn: DELCO.DK ApS NETVÆRK-KOMMUNIKATION-INSTALLATION | Email: kenn@delco.dk | Telefon: 39559000.0 | Postdistrikt: 2860
+111. Virksomhedsnavn: DELPRO A/S | Email: del@delpro.dk | Telefon: 76322700.0 | Postdistrikt: 2630
+112. Virksomhedsnavn: DELPRO A/S | Email: del@delpro.dk | Telefon: 76322700.0 | Postdistrikt: 2630
+113. Virksomhedsnavn: DEMSKOV EL A/S | Email: kontor@demskov.dk | Telefon: 36709507.0 | Postdistrikt: 2610
+114. Virksomhedsnavn: DEMSKOV EL A/S | Email: kontor@demskov.dk | Telefon: 36709507.0 | Postdistrikt: 2610
+115. Virksomhedsnavn: Dimatech | Email: Dimatech@outlook.dk | Telefon: 51928420.0 | Postdistrikt: 4690
+116. Virksomhedsnavn: Dimatech | Email: Dimatech@outlook.dk | Telefon: 51928420.0 | Postdistrikt: 4690
+117. Virksomhedsnavn: DI-TEKNIK A/S | Email: jco@di-teknik.dk | Telefon: 56570066.0 | Postdistrikt: 4600
+118. Virksomhedsnavn: DI-TEKNIK A/S | Email: jco@di-teknik.dk | Telefon: 56570066.0 | Postdistrikt: 4600
+119. Virksomhedsnavn: DITLEV-BURKE INDUSTRIAL TOOLS A/S | Email: svend.nielsen@ditlevburke.com | Telefon: 59648484.0 | Postdistrikt: 4550
+120. Virksomhedsnavn: DITLEV-BURKE INDUSTRIAL TOOLS A/S | Email: svend.nielsen@ditlevburke.com | Telefon: 59648484.0 | Postdistrikt: 4550
+121. Virksomhedsnavn: DITLEVSEN & SKOV INSTALLATIONER A/S | Email: cs@ditlevsen-skov.dk | Telefon: 72406262.0 | Postdistrikt: 2650
+122. Virksomhedsnavn: DITLEVSEN & SKOV INSTALLATIONER A/S | Email: cs@ditlevsen-skov.dk | Telefon: 72406262.0 | Postdistrikt: 2650
+123. Virksomhedsnavn: DK EL ApS | Email: dkel@dkel.nu | Telefon: 22509988.0 | Postdistrikt: 2690
+124. Virksomhedsnavn: DK EL ApS | Email: dkel@dkel.nu | Telefon: 22509988.0 | Postdistrikt: 2690
+125. Virksomhedsnavn: DK El & Teknik ApS | Email: DK-EL@outlook.dk | Telefon: 26273020.0 | Postdistrikt: 2625
+126. Virksomhedsnavn: DK El & Teknik ApS | Email: DK-EL@outlook.dk | Telefon: 26273020.0 | Postdistrikt: 2625
+127. Virksomhedsnavn: DMX LIGHT | Email: michael@dmxlight.dk | Telefon: 71999196.0 | Postdistrikt: 4100
+128. Virksomhedsnavn: DMX LIGHT | Email: michael@dmxlight.dk | Telefon: 71999196.0 | Postdistrikt: 4100
+129. Virksomhedsnavn: DOMS A/S | Email: doms@doms.dk | Telefon: 43299400.0 | Postdistrikt: 2600
+130. Virksomhedsnavn: DOMS A/S | Email: doms@doms.dk | Telefon: 43299400.0 | Postdistrikt: 2600
+131. Virksomhedsnavn: DS EL-TEKNIK ApS | Email: pl@ds-elteknik.dk | Telefon: 36140300.0 | Postdistrikt: 2610
+132. Virksomhedsnavn: DS EL-TEKNIK ApS | Email: pl@ds-elteknik.dk | Telefon: 36140300.0 | Postdistrikt: 2610
+133. Virksomhedsnavn: DTU-RISØ | Email: vlj@adm.dtu.dk | Telefon: 46774677.0 | Postdistrikt: 4000
+134. Virksomhedsnavn: DTU-RISØ | Email: vlj@adm.dtu.dk | Telefon: 46774677.0 | Postdistrikt: 4000
+135. Virksomhedsnavn: DUEMOSE EL ApS | Email: info@duemose-el.dk | Postdistrikt: 3200
+136. Virksomhedsnavn: Duo Teknik ApS | Email: kihlgast@gmail.com | Telefon: 36751258.0 | Postdistrikt: 2650
+137. Virksomhedsnavn: Duo Teknik ApS | Email: kihlgast@gmail.com | Telefon: 36751258.0 | Postdistrikt: 2650
+138. Virksomhedsnavn: DYHL ELECTRIC ApS | Email: dyhl@dyhl-el.dk | Telefon: 49704925.0 | Postdistrikt: 3100
+139. Virksomhedsnavn: DYHL ELECTRIC ApS | Email: dyhl@dyhl-el.dk | Telefon: 49704925.0 | Postdistrikt: 3100
+140. Virksomhedsnavn: ECA ELEKTRIC ApS | Email: el@eca-elektric.dk | Telefon: 44447134.0 | Postdistrikt: 2750
+141. Virksomhedsnavn: ECA ELEKTRIC ApS | Email: el@eca-elektric.dk | Telefon: 44447134.0 | Postdistrikt: 2750
+142. Virksomhedsnavn: Eco Techniq Solution A/S | Email: info@ecotechniqsolution.dk | Telefon: 72224090.0 | Postdistrikt: 2635
+143. Virksomhedsnavn: Eco Techniq Solution A/S | Email: info@ecotechniqsolution.dk | Telefon: 72224090.0 | Postdistrikt: 2635
+144. Virksomhedsnavn: Edelskov & Frandsen ApS | Email: klint.frandsen.el@gmail.com | Telefon: 60144054.0 | Postdistrikt: 4760
+145. Virksomhedsnavn: Edelskov & Frandsen ApS | Email: klint.frandsen.el@gmail.com | Telefon: 60144054.0 | Postdistrikt: 4760
+146. Virksomhedsnavn: EDF Danmark A/S | Email: salg@citelum.dk | Telefon: 32641000.0 | Postdistrikt: 2650
+147. Virksomhedsnavn: Eiland El-installation A/S | Email: gl@eilandel.dk | Telefon: 58841400.0 | Postdistrikt: 4200
+148. Virksomhedsnavn: Eiland El-installation A/S | Email: gl@eilandel.dk | Telefon: 58841400.0 | Postdistrikt: 4200
+149. Virksomhedsnavn: Eiland Elinstallation A/S | Email: info@eilandel.dk | Telefon: 58841400.0 | Postdistrikt: 4400
+150. Virksomhedsnavn: Eiland Elinstallation A/S | Email: info@eilandel.dk | Telefon: 58841400.0 | Postdistrikt: 4400
+151. Virksomhedsnavn: EILAND HØNG A/S | Email: gl@eilandel.dk | Telefon: 58841400.0 | Postdistrikt: 4270
+152. Virksomhedsnavn: EILAND HØNG A/S | Email: gl@eilandel.dk | Telefon: 58841400.0 | Postdistrikt: 4270
+153. Virksomhedsnavn: E. Kallesøe Aut. El-installationsfirma A/S | Email: kallesoe@kallesoe.dk | Telefon: 29907711.0 | Postdistrikt: 4720
+154. Virksomhedsnavn: Ela Installation ApS | Email: Ela@installation.dk | Telefon: 51518551.0 | Postdistrikt: 2605
+155. Virksomhedsnavn: Ela Installation ApS | Email: Ela@installation.dk | Telefon: 51518551.0 | Postdistrikt: 2605
+156. Virksomhedsnavn: El-Børsen ApS | Email: peter@el-borsen.dk | Telefon: 91190000.0 | Postdistrikt: 2880
+157. Virksomhedsnavn: EL:CON Glostrup A/S | Email: elcon@elcon-as.dk | Telefon: 72220666.0 | Postdistrikt: 2600
+158. Virksomhedsnavn: EL:CON Glostrup A/S | Email: elcon@elcon-as.dk | Telefon: 72220666.0 | Postdistrikt: 2600
+159. Virksomhedsnavn: EL:CON Roskilde A/S | Email: elcon@elcon.dk | Telefon: 72220666.0 | Postdistrikt: 4000
+160. Virksomhedsnavn: EL:CON Roskilde A/S | Email: elcon@elcon.dk | Telefon: 72220666.0 | Postdistrikt: 4000
+161. Virksomhedsnavn: EL-CONTROL ApS | Email: info@el-control.dk | Telefon: 43628755.0 | Postdistrikt: 2620
+162. Virksomhedsnavn: EL-CONTROL ApS | Email: info@el-control.dk | Telefon: 43628755.0 | Postdistrikt: 2620
+163. Virksomhedsnavn: EL-DAM ApS | Email: el-dam@mail.dk | Telefon: 47531938.0 | Postdistrikt: 3630
+164. Virksomhedsnavn: EL-DAM ApS | Email: el-dam@mail.dk | Telefon: 47531938.0 | Postdistrikt: 3630
+165. Virksomhedsnavn: ELECTRICOM A/S | Email: kontakt@electricom.dk | Postdistrikt: 4400
+166. Virksomhedsnavn: ELECTRICOM A/S | Email: kontakt@electricom.dk | Postdistrikt: 4400
+167. Virksomhedsnavn: Electricom A/S, Afd. Holbæk | Email: kontakt@electricom.dk | Telefon: 59461966.0 | Postdistrikt: 4300
+168. Virksomhedsnavn: Electricom A/S, Afd. Holbæk | Email: kontakt@electricom.dk | Telefon: 59461966.0 | Postdistrikt: 4300
+169. Virksomhedsnavn: Electricom A/S, Afd. Odsherred | Email: kontakt@electricom.dk | Telefon: 59931966.0 | Postdistrikt: 4500
+170. Virksomhedsnavn: Electricom A/S, Afd. Odsherred | Email: kontakt@electricom.dk | Telefon: 59931966.0 | Postdistrikt: 4500
+171. Virksomhedsnavn: Elegance | Email: kenzobaloo@hotmail.com | Telefon: 40784248.0 | Postdistrikt: 4690
+172. Virksomhedsnavn: Elektriker Birger Frederiksen | Email: elektrikerbirgerfrederiksen@gmail.com | Telefon: 60165600.0 | Postdistrikt: 1850
+173. Virksomhedsnavn: ELEKTRIKEREN V/MORTEN ANDERSEN | Email: el@elektrikeren.dk | Telefon: 36709251.0 | Postdistrikt: 2640
+174. Virksomhedsnavn: ELEKTRIKEREN V/MORTEN ANDERSEN | Email: el@elektrikeren.dk | Telefon: 36709251.0 | Postdistrikt: 2640
+175. Virksomhedsnavn: Elektrogården Ringsted | Email: info@elektrogaarden.dk | Telefon: 58264730.0 | Postdistrikt: 4100
+176. Virksomhedsnavn: Elektrogården Ringsted | Email: info@elektrogaarden.dk | Telefon: 58264730.0 | Postdistrikt: 4100
+177. Virksomhedsnavn: ELEKTROGÅRDEN SORØ ApS | Email: info@elektrogaarden.dk | Telefon: 58264730.0 | Postdistrikt: 4180
+178. Virksomhedsnavn: ELEKTROGÅRDEN SORØ ApS | Email: info@elektrogaarden.dk | Telefon: 58264730.0 | Postdistrikt: 4180
+179. Virksomhedsnavn: ELEKTRUS A/S | Email: fh@fh.dk | Telefon: 48405050.0 | Postdistrikt: 3000
+180. Virksomhedsnavn: EL ENTREPRISEN ApS | Email: lehrnarts@gmail.com | Telefon: 81818134.0 | Postdistrikt: 2625
+181. Virksomhedsnavn: EL ENTREPRISEN ApS | Email: lehrnarts@gmail.com | Telefon: 81818134.0 | Postdistrikt: 2625
+182. Virksomhedsnavn: elfirmaet hjortskov & jensen a/s | Email: el-hj@firma.dk | Telefon: 46152651.0 | Postdistrikt: 3450
+183. Virksomhedsnavn: elfirmaet hjortskov & jensen a/s | Email: el-hj@firma.dk | Telefon: 46152651.0 | Postdistrikt: 3450
+184. Virksomhedsnavn: El-Huset Jyderup ApS | Email: mwj@mikk-el.com | Postdistrikt: 4450
+185. Virksomhedsnavn: Elinstallatøren ApS | Email: mail@elinstallatoeren.dk | Telefon: 70705858.0 | Postdistrikt: 2740
+186. Virksomhedsnavn: Elinstallatøren ApS | Email: mail@elinstallatoeren.dk | Telefon: 70705858.0 | Postdistrikt: 2740
+187. Virksomhedsnavn: EL-JENSEN A/S | Email: mhj@el-jensen.dk | Telefon: 56650627.0 | Postdistrikt: 4600
+188. Virksomhedsnavn: Elme EL ApS | Email: Fredehs@gmail.com | Telefon: 26172507.0 | Postdistrikt: 4600
+189. Virksomhedsnavn: Elme EL ApS | Email: Fredehs@gmail.com | Telefon: 26172507.0 | Postdistrikt: 4600
+190. Virksomhedsnavn: El og Teknik ApS | Email: ap@ac-carstensen.dk | Telefon: 55720309.0 | Postdistrikt: 4700
+191. Virksomhedsnavn: El og Teknik ApS | Email: ap@ac-carstensen.dk | Telefon: 55720309.0 | Postdistrikt: 4700
+192. Virksomhedsnavn: EL OG VVS CENTER BORNHOLM ApS | Email: ahh@elogvvscenter.dk | Telefon: 56492001.0 | Postdistrikt: 3730
+193. Virksomhedsnavn: EL-PETER ApS | Email: elpeter@elpeter.dk | Telefon: 49261848.0 | Postdistrikt: 3490
+194. Virksomhedsnavn: El-Rossen ApS | Email: info@el-rossen.dk | Postdistrikt: 4682
+195. Virksomhedsnavn: El-Rossen ApS | Email: info@el-rossen.dk | Postdistrikt: 4682
+196. Virksomhedsnavn: Elsec A/S | Email: info@elsec.dk | Telefon: 36899080.0 | Postdistrikt: 2650
+197. Virksomhedsnavn: Elsec A/S | Email: info@elsec.dk | Telefon: 36899080.0 | Postdistrikt: 2650
+198. Virksomhedsnavn: ELsynergi ApS | Email: ms@avilladsen.dk | Telefon: 60806593.0 | Postdistrikt: 4000
+199. Virksomhedsnavn: ELsynergi ApS | Email: ms@avilladsen.dk | Telefon: 60806593.0 | Postdistrikt: 4000
+200. Virksomhedsnavn: El-team fyn A/S | Email: info@elteamkbh.dk | Telefon: 33147893.0 | Postdistrikt: 2600
+201. Virksomhedsnavn: El-team fyn A/S | Email: info@elteamkbh.dk | Telefon: 33147893.0 | Postdistrikt: 2600
+202. Virksomhedsnavn: Eltel, Hørkær, Herlev | Email: loen@eltelnetworks.com | Telefon: 88135000.0 | Postdistrikt: 2730
+203. Virksomhedsnavn: Eltel, Hørkær, Herlev | Email: loen@eltelnetworks.com | Telefon: 88135000.0 | Postdistrikt: 2730
+204. Virksomhedsnavn: Eltemo ApS | Email: kontakt@eltemo.dk | Postdistrikt: 4100
+205. Virksomhedsnavn: Eltemo ApS | Email: kontakt@eltemo.dk | Postdistrikt: 4100
+206. Virksomhedsnavn: Elternativet ApS | Email: pn@cmplicity.com | Postdistrikt: 2605
+207. Virksomhedsnavn: Elternativet ApS | Email: pn@cmplicity.com | Postdistrikt: 2605
+208. Virksomhedsnavn: Eltronic Ballerup | Email: info@eltronic.dk | Telefon: 76740101.0 | Postdistrikt: 2750
+209. Virksomhedsnavn: Eltronic Ballerup | Email: info@eltronic.dk | Telefon: 76740101.0 | Postdistrikt: 2750
+210. Virksomhedsnavn: El & varmepumpecenter ApS | Email: info@elogvarme.dk | Telefon: 59912840.0 | Postdistrikt: 4500
+211. Virksomhedsnavn: El & varmepumpecenter ApS | Email: info@elogvarme.dk | Telefon: 59912840.0 | Postdistrikt: 4500
+212. Virksomhedsnavn: ENERGIELEKTRIKEREN ApS | Email: info@energiel.dk | Telefon: 30322722.0 | Postdistrikt: 4622
+213. Virksomhedsnavn: EVOTECT ApS | Email: info@evotect.dk | Telefon: 70238787.0 | Postdistrikt: 4681
+214. Virksomhedsnavn: EVU I/S | Email: evu@evu.dk | Telefon: 36726400.0 | Postdistrikt: 2605
+215. Virksomhedsnavn: EVU I/S | Email: evu@evu.dk | Telefon: 36726400.0 | Postdistrikt: 2605
+216. Virksomhedsnavn: Faxe-Orup El-Installation ApS | Email: el@faxe-orup.dk | Telefon: 56713160.0 | Postdistrikt: 4640
+217. Virksomhedsnavn: Fendt-Hansen ApS | Email: mv@fendt-hansen.dk | Telefon: 48712255.0 | Postdistrikt: 2200
+218. Virksomhedsnavn: Fendt-Hansen ApS | Email: mv@fendt-hansen.dk | Telefon: 48712255.0 | Postdistrikt: 2200
+219. Virksomhedsnavn: Finn L. & Davidsen A/S | Email: salg@fld.dk | Telefon: 70122020.0 | Postdistrikt: 4600
+220. Virksomhedsnavn: Finn L. & Davidsen A/S | Email: salg@fld.dk | Telefon: 70122020.0 | Postdistrikt: 4600
+221. Virksomhedsnavn: Finn L. & Davidsen A/S | Email: hanne@fld.dk | Telefon: 70122020.0 | Postdistrikt: 4600
+222. Virksomhedsnavn: Finn L. & Davidsen A/S | Email: hanne@fld.dk | Telefon: 70122020.0 | Postdistrikt: 4600
+223. Virksomhedsnavn: Finn L. & Davidsen A/S | Email: salg@fld.dk | Telefon: 70122020.0 | Postdistrikt: 2605
+224. Virksomhedsnavn: Finn L. & Davidsen A/S | Email: salg@fld.dk | Telefon: 70122020.0 | Postdistrikt: 2605
+225. Virksomhedsnavn: FINN VINDAHL ANDERSEN. VVS-ENTREPRISE A/S | Email: fva@fva-vvs.dk | Telefon: 49700624.0 | Postdistrikt: 3100
+226. Virksomhedsnavn: FINN VINDAHL ANDERSEN. VVS-ENTREPRISE A/S | Email: fva@fva-vvs.dk | Telefon: 49700624.0 | Postdistrikt: 3100
+227. Virksomhedsnavn: Firma Egon M. Petersen Aut. el-installatør v/Christian Martens Petersen | Email: crelle_p@hotmail.com | Telefon: 27287170.0 | Postdistrikt: 2000
+228. Virksomhedsnavn: Firma Egon M. Petersen Aut. el-installatør v/Christian Martens Petersen | Email: crelle_p@hotmail.com | Telefon: 27287170.0 | Postdistrikt: 2000
+229. Virksomhedsnavn: FISKER EL A/S | Email: mail@fisker-el.dk | Telefon: 39561420.0 | Postdistrikt: 2610
+230. Virksomhedsnavn: FISKER EL A/S | Email: mail@fisker-el.dk | Telefon: 39561420.0 | Postdistrikt: 2610
+231. Virksomhedsnavn: FISKER EL A/S | Email: mail@fisker-el.dk | Telefon: 39561420.0 | Postdistrikt: 2870
+232. Virksomhedsnavn: FISKER EL A/S | Email: mail@fisker-el.dk | Telefon: 39561420.0 | Postdistrikt: 2870
+233. Virksomhedsnavn: FLYES EL-SERVICE A/S | Email: info@flyes-el.dk | Postdistrikt: 3000
+234. Virksomhedsnavn: FORSYNING HELSINGØR SERVICE A/S | Email: fh@fh.dk | Telefon: 48405050.0 | Postdistrikt: 3000
+235. Virksomhedsnavn: FORSYNING HELSINGØR SERVICE A/S | Email: fh@fh.dk | Telefon: 48405050.0 | Postdistrikt: 3000
+236. Virksomhedsnavn: FREDERIKSBERG EL-INSTALLATION A/S | Email: frb@frederiksberg-el.dk | Telefon: 35395133.0 | Postdistrikt: 1879
+237. Virksomhedsnavn: FUBUTEC ApS | Email: lf@fubutec.dk | Telefon: 81717500.0 | Postdistrikt: 3700
+238. Virksomhedsnavn: FUBUTEC ApS | Email: lf@fubutec.dk | Telefon: 81717500.0 | Postdistrikt: 3700
+239. Virksomhedsnavn: FUGMANN A/S | Email: info@fugmann-el.dk | Telefon: 36150505.0 | Postdistrikt: 2500
+240. Virksomhedsnavn: FUGMANN A/S | Email: info@fugmann-el.dk | Telefon: 36150505.0 | Postdistrikt: 2500
+241. Virksomhedsnavn: G4S SECURITY SERVICES A/S | Email: sikring@dk.g4s.com | Telefon: 43865000.0 | Postdistrikt: 2620
+242. Virksomhedsnavn: G4S SECURITY SERVICES A/S | Email: sikring@dk.g4s.com | Telefon: 43865000.0 | Postdistrikt: 2620
+243. Virksomhedsnavn: GELCOM ApS | Email: info@gelcom.dk | Telefon: 35142161.0 | Postdistrikt: 4100
+244. Virksomhedsnavn: GELCOM ApS | Email: info@gelcom.dk | Telefon: 35142161.0 | Postdistrikt: 4100
+245. Virksomhedsnavn: Gelcom ApS | Email: info@gelcom.dk | Telefon: 35142161.0 | Postdistrikt: 4100
+246. Virksomhedsnavn: Gelcom ApS | Email: info@gelcom.dk | Telefon: 35142161.0 | Postdistrikt: 4100
+247. Virksomhedsnavn: Gelcom ApS Kbh | Email: info@gelcom.dk | Telefon: 35142161.0 | Postdistrikt: 2670
+248. Virksomhedsnavn: Gelcom ApS Kbh | Email: info@gelcom.dk | Telefon: 35142161.0 | Postdistrikt: 2670
+249. Virksomhedsnavn: GRAFISK MASKINFABRIK A/S | Email: gm@gm.dk | Telefon: 45812300.0 | Postdistrikt: 3460
+250. Virksomhedsnavn: Grønfeldt El ApS | Email: dennis@gronfeldt-el.dk | Postdistrikt: 2670
+251. Virksomhedsnavn: GSR TEKNIK ApS | Email: info@gsr-teknik.dk | Telefon: 92260260.0 | Postdistrikt: 2770
+252. Virksomhedsnavn: GSR TEKNIK ApS | Email: info@gsr-teknik.dk | Telefon: 92260260.0 | Postdistrikt: 2770
+253. Virksomhedsnavn: HAHN & DAMGAARD ApS | Email: Info@hdel.dk | Telefon: 31464900.0 | Postdistrikt: 2770
+254. Virksomhedsnavn: Hansens El-Service | Email: kenni@hansens-el.dk | Postdistrikt: 4900
+255. Virksomhedsnavn: Hansens El-Service | Email: kenni@hansens-el.dk | Postdistrikt: 4900
+256. Virksomhedsnavn: HARESKOV ELEKTRIC A/S | Email: mail@hareskov-elektric.dk | Telefon: 44484801.0 | Postdistrikt: 3500
+257. Virksomhedsnavn: HARESKOV ELEKTRIC A/S | Email: mail@hareskov-elektric.dk | Telefon: 44484801.0 | Postdistrikt: 3500
+258. Virksomhedsnavn: Haslev El-Service ApS | Email: kontakt@haslev-el.dk | Postdistrikt: 4690
+259. Virksomhedsnavn: Haslev El-Service ApS | Email: kontakt@haslev-el.dk | Postdistrikt: 4690
+260. Virksomhedsnavn: Havnsø El | Email: havn.elektrikeren@gmail.com | Postdistrikt: 4450
+261. Virksomhedsnavn: HELSINGØR EL-TEKNIK ApS | Email: info@helsingor-elteknik.dk | Telefon: 49109565.0 | Postdistrikt: 3490
+262. Virksomhedsnavn: HELSINGØR EL-TEKNIK ApS | Email: info@helsingor-elteknik.dk | Telefon: 49109565.0 | Postdistrikt: 3490
+263. Virksomhedsnavn: HENNING JENSEN KØGE A/S | Email: hjensen@hjensen.dk | Telefon: 56651350.0 | Postdistrikt: 4600
+264. Virksomhedsnavn: Henrik W. Hansen VVS, EL og Blik A/S | Email: hwh@hwhvvs.dk | Telefon: 70701535.0 | Postdistrikt: 2770
+265. Virksomhedsnavn: Henrik W. Hansen VVS, EL og Blik A/S | Email: hwh@hwhvvs.dk | Telefon: 70701535.0 | Postdistrikt: 2770
+266. Virksomhedsnavn: HHR EL-TEKNIK ApS | Email: ml@hhrel-teknik.dk | Telefon: 70272404.0 | Postdistrikt: 2820
+267. Virksomhedsnavn: HHR EL-TEKNIK ApS | Email: ml@hhrel-teknik.dk | Telefon: 70272404.0 | Postdistrikt: 2820
+268. Virksomhedsnavn: HJ. Jørgensen & Søn Aps | Email: morten@hjjs.dk | Postdistrikt: 2840
+269. Virksomhedsnavn: HJ. Jørgensen & Søn Aps | Email: morten@hjjs.dk | Postdistrikt: 2840
+270. Virksomhedsnavn: Hjorth Elektrik | Email: hjorth.elektrik@gmail.com | Telefon: 22748668.0 | Postdistrikt: 3600
+271. Virksomhedsnavn: Hjorth Elektrik | Email: hjorth.elektrik@gmail.com | Telefon: 22748668.0 | Postdistrikt: 3600
+272. Virksomhedsnavn: HOFFMANN A/S | Email: hoffmann@hoffmann.dk | Telefon: 43299000.0 | Postdistrikt: 2600
+273. Virksomhedsnavn: HOFFMANN A/S | Email: hoffmann@hoffmann.dk | Telefon: 43299000.0 | Postdistrikt: 2600
+274. Virksomhedsnavn: HOLM EL - TEKNIK ApS | Email: kim@holmelteknik.dk | Telefon: 71102030.0 | Postdistrikt: 2600
+275. Virksomhedsnavn: HOLM EL - TEKNIK ApS | Email: kim@holmelteknik.dk | Telefon: 71102030.0 | Postdistrikt: 2600
+276. Virksomhedsnavn: Holmstrup & Mortensen A/S | Email: info@ringsted-el.dk | Telefon: 57617714.0 | Postdistrikt: 4000
+277. Virksomhedsnavn: Holmstrup & Mortensen A/S | Email: info@ringsted-el.dk | Telefon: 57617714.0 | Postdistrikt: 4000
+278. Virksomhedsnavn: Hougaard El & Teknik ApS | Email: info@mhteknik.dk | Postdistrikt: 2630
+279. Virksomhedsnavn: Hougaard El & Teknik ApS | Email: info@mhteknik.dk | Postdistrikt: 2630
+280. Virksomhedsnavn: HOUGAARD & PIHL ApS | Email: phil@teknik.dk | Telefon: 57615712.0 | Postdistrikt: 4100
+281. Virksomhedsnavn: HOUGAARD & PIHL ApS | Email: phil@teknik.dk | Telefon: 57615712.0 | Postdistrikt: 4100
+282. Virksomhedsnavn: Hovmand Energi ApS | Email: info@hovmandenergi.dk | Telefon: 30262660.0 | Postdistrikt: 2650
+283. Virksomhedsnavn: Hovmand Energi ApS | Email: info@hovmandenergi.dk | Telefon: 30262660.0 | Postdistrikt: 2650
+284. Virksomhedsnavn: HRH EL A/S | Email: el@hrh.dk | Telefon: 43437720.0 | Postdistrikt: 2620
+285. Virksomhedsnavn: HRH EL A/S | Email: el@hrh.dk | Telefon: 43437720.0 | Postdistrikt: 2620
+286. Virksomhedsnavn: HSG El-teknik ApS | Email: info@hsg-el.dk | Telefon: 53625256.0 | Postdistrikt: 2610
+287. Virksomhedsnavn: HSG El-teknik ApS | Email: info@hsg-el.dk | Telefon: 53625256.0 | Postdistrikt: 2610
+288. Virksomhedsnavn: HØJGAARD EL & SIKRING ApS | Email: info@elogsikring.dk | Telefon: 21456064.0 | Postdistrikt: 2730
+289. Virksomhedsnavn: Høj Service ApS | Email: henrik@hh-installation.dk | Telefon: 58501218.0 | Postdistrikt: 4200
+290. Virksomhedsnavn: Høj Service ApS | Email: henrik@hh-installation.dk | Telefon: 58501218.0 | Postdistrikt: 4200
+291. Virksomhedsnavn: HØYRUP & CLEMMENSEN A/S | Email: info@hoyrup-clemmensen.dk | Telefon: 33863900.0 | Postdistrikt: 2450
+292. Virksomhedsnavn: HØYRUP & CLEMMENSEN A/S | Email: info@hoyrup-clemmensen.dk | Telefon: 33863900.0 | Postdistrikt: 2450
+293. Virksomhedsnavn: IBSEN EL-ANLÆG A/S | Email: info@ibsen-el.dk | Telefon: 46352000.0 | Postdistrikt: 4000
+294. Virksomhedsnavn: IBSEN EL-ANLÆG A/S | Email: info@ibsen-el.dk | Telefon: 46352000.0 | Postdistrikt: 4000
+295. Virksomhedsnavn: Ibsø El og Teknik | Email: mibsoe@gmail.com | Telefon: 42471613.0 | Postdistrikt: 3630
+296. Virksomhedsnavn: Ibsø El og Teknik | Email: mibsoe@gmail.com | Telefon: 42471613.0 | Postdistrikt: 3630
+297. Virksomhedsnavn: ICONN ApS | Email: bogholderi@iproperties.dk | Postdistrikt: 3650
+298. Virksomhedsnavn: ICONN ApS | Email: bogholderi@iproperties.dk | Postdistrikt: 3650
+299. Virksomhedsnavn: IH-EL ApS | Email: heine@ih-el.dk | Telefon: 50208333.0 | Postdistrikt: 3300
+300. Virksomhedsnavn: IH-EL ApS | Email: heine@ih-el.dk | Telefon: 50208333.0 | Postdistrikt: 3300
+301. Virksomhedsnavn: Innovativ EL teknik ApS | Email: omergur97@gmail.com | Telefon: 26851319.0 | Postdistrikt: 2630
+302. Virksomhedsnavn: Innovativ EL teknik ApS | Email: omergur97@gmail.com | Telefon: 26851319.0 | Postdistrikt: 2630
+303. Virksomhedsnavn: INSTA A/S | Email: info@insta-as.dk | Telefon: 55751919.0 | Postdistrikt: 4700
+304. Virksomhedsnavn: INSTA A/S | Email: info@insta-as.dk | Telefon: 55751919.0 | Postdistrikt: 4700
+305. Virksomhedsnavn: I/S REFA | Email: refa@refa.dk | Telefon: 54841400.0 | Postdistrikt: 4800
+306. Virksomhedsnavn: I/S REFA | Email: refa@refa.dk | Telefon: 54841400.0 | Postdistrikt: 4800
+307. Virksomhedsnavn: ISS Facility Services A/S | Email: arbejdsmiljoe@dk.issworld.com | Postdistrikt: 2100
+308. Virksomhedsnavn: ITS TEKNIK A/S | Email: info@ITS-Teknik.dk | Telefon: 46757227.0 | Postdistrikt: 4000
+309. Virksomhedsnavn: ITS TEKNIK A/S | Email: info@ITS-Teknik.dk | Telefon: 46757227.0 | Postdistrikt: 4000
+310. Virksomhedsnavn: Jacobsen-El v/T.Fuglsang-Jacobsen | Email: jacobsen-el@mail.dk | Postdistrikt: 1900
+311. Virksomhedsnavn: JAH & DE BLÅ MÆND A/S (H4) | Email: info@3blaa.dk | Telefon: 70252590.0 | Postdistrikt: 2200
+312. Virksomhedsnavn: JAH & DE BLÅ MÆND A/S (H4) | Email: info@3blaa.dk | Telefon: 70252590.0 | Postdistrikt: 2200
+313. Virksomhedsnavn: JAMO SIKRING A/S | Email: jamo@jamo-sikring.dk | Telefon: 23413472.0 | Postdistrikt: 2610
+314. Virksomhedsnavn: JAMO SIKRING A/S | Email: jamo@jamo-sikring.dk | Telefon: 23413472.0 | Postdistrikt: 2610
+315. Virksomhedsnavn: J C JENSEN A/S | Email: mj@jcjensen.dk | Telefon: 55370172.0 | Postdistrikt: 4760
+316. Virksomhedsnavn: J C JENSEN A/S | Email: mj@jcjensen.dk | Telefon: 55370172.0 | Postdistrikt: 4760
+317. Virksomhedsnavn: JDB El-teknik ApS | Email: jdb@jdb-elteknik.dk | Telefon: 31422801.0 | Postdistrikt: 2000
+318. Virksomhedsnavn: JDB El-teknik ApS | Email: jdb@jdb-elteknik.dk | Telefon: 31422801.0 | Postdistrikt: 2000
+319. Virksomhedsnavn: JELCO EL-ANLÆG ApS | Email: jelco@wanadoo.dk | Telefon: 36444543.0 | Postdistrikt: 2500
+320. Virksomhedsnavn: JELCO EL-ANLÆG ApS | Email: jelco@wanadoo.dk | Telefon: 36444543.0 | Postdistrikt: 2500
+321. Virksomhedsnavn: JENO ELECTRIC ApS | Email: jeno@jeno.dk | Telefon: 44661828.0 | Postdistrikt: 2605
+322. Virksomhedsnavn: JENO ELECTRIC ApS | Email: jeno@jeno.dk | Telefon: 44661828.0 | Postdistrikt: 2605
+323. Virksomhedsnavn: Jensen Denmark A/S | Email: info-dk@jensen-group.com | Telefon: 56943100.0 | Postdistrikt: 3700
+324. Virksomhedsnavn: Jensen Denmark A/S | Email: info-dk@jensen-group.com | Telefon: 56943100.0 | Postdistrikt: 3700
+325. Virksomhedsnavn: Jeudan Projekt & Service A/S | Email: info@jeudan.dk | Telefon: 70106070.0 | Postdistrikt: 1260
+326. Virksomhedsnavn: Jeudan Projekt & Service A/S | Email: info@jeudan.dk | Telefon: 70106070.0 | Postdistrikt: 1260
+327. Virksomhedsnavn: JS VENTILATION A/S | Email: js@js-ventilation.dk | Telefon: 43422010.0 | Postdistrikt: 2600
+328. Virksomhedsnavn: Jupiter El-Installation ApS | Email: info@jupiterel.dk | Telefon: 28993899.0 | Postdistrikt: 2830
+329. Virksomhedsnavn: Jupiter El-Installation ApS | Email: info@jupiterel.dk | Telefon: 28993899.0 | Postdistrikt: 2830
+330. Virksomhedsnavn: Jysk CTS A/S | Email: info@jysk-cts.dk | Telefon: 75541200.0 | Postdistrikt: 2690
+331. Virksomhedsnavn: KAJ RASMUSSEN & SØN, BALLERUP, ApS | Email: ph@h-el.dk | Telefon: 44971810.0 | Postdistrikt: 2765
+332. Virksomhedsnavn: Kalundborg RefineryA/S | Email: kal-myndighed@kalundborgrefinery.com | Telefon: 59574500.0 | Postdistrikt: 4400
+333. Virksomhedsnavn: KBH El-Teknik ApS | Email: jandyhrberg@hotmail.com | Telefon: 22126127.0 | Postdistrikt: 2635
+334. Virksomhedsnavn: KBH El-Teknik ApS | Email: jandyhrberg@hotmail.com | Telefon: 22126127.0 | Postdistrikt: 2635
+335. Virksomhedsnavn: Kemp & Lauritzen A/S | Email: kl@kemp-lauritzen.dk | Telefon: 67603541.0 | Postdistrikt: 4100
+336. Virksomhedsnavn: Kemp & Lauritzen A/S | Email: kl@kemp-lauritzen.dk | Telefon: 67603541.0 | Postdistrikt: 4100
+337. Virksomhedsnavn: Kemp & Lauritzen A/S | Email: kl@kemp-lauritzen.dk | Telefon: 43668888.0 | Postdistrikt: 2650
+338. Virksomhedsnavn: Kemp & Lauritzen A/S | Email: kl@kemp-lauritzen.dk | Telefon: 43668888.0 | Postdistrikt: 2650
+339. Virksomhedsnavn: KEMP & LAURITZEN A/S -Albertslund | Email: kl@kemp-lauritzen.dk | Telefon: 43668888.0 | Postdistrikt: 2620
+340. Virksomhedsnavn: KEMP & LAURITZEN A/S -Albertslund | Email: kl@kemp-lauritzen.dk | Telefon: 43668888.0 | Postdistrikt: 2620
+341. Virksomhedsnavn: KEMP & LAURITZEN A/S -Kalundborg | Email: kl@kemp-lauritzen.dk | Telefon: 59513059.0 | Postdistrikt: 4400
+342. Virksomhedsnavn: KEMP & LAURITZEN A/S -Kalundborg | Email: kl@kemp-lauritzen.dk | Telefon: 59513059.0 | Postdistrikt: 4400
+343. Virksomhedsnavn: KN El-teknik | Email: KNelektriker@gmail.com | Telefon: 26190350.0 | Postdistrikt: 3000
+344. Virksomhedsnavn: KN El-teknik | Email: KNelektriker@gmail.com | Telefon: 26190350.0 | Postdistrikt: 3000
+345. Virksomhedsnavn: KNUDSKER EL APS | Email: info@knudsker-el.dk | Telefon: 56956850.0 | Postdistrikt: 3700
+346. Virksomhedsnavn: KNUDSKER EL APS | Email: info@knudsker-el.dk | Telefon: 56956850.0 | Postdistrikt: 3700
+347. Virksomhedsnavn: KOKHOLM SØRENSEN ApS | Email: el@kokholm.nu | Telefon: 44841750.0 | Postdistrikt: 2860
+348. Virksomhedsnavn: Kontra EL ApS | Email: cb@boegh-el.dk | Telefon: 35820408.0 | Postdistrikt: 2610
+349. Virksomhedsnavn: KP-EL ApS | Email: Kp-el@outlook.dk | Telefon: 60894532.0 | Postdistrikt: 2670
+350. Virksomhedsnavn: Krebs-Arnbo | Email: kontakt@krebs-arnbo.dk | Telefon: 60606044.0 | Postdistrikt: 4622
+351. Virksomhedsnavn: KS-EL Entreprise v/Kennet Sidal | Email: til@ksel.dk | Telefon: 31757575.0 | Postdistrikt: 2791
+352. Virksomhedsnavn: K.S. VVS & EL ApS | Email: k.s.vvs.service@gmail.com | Telefon: 61205060.0 | Postdistrikt: 2635
+353. Virksomhedsnavn: K.S. VVS & EL ApS | Email: k.s.vvs.service@gmail.com | Telefon: 61205060.0 | Postdistrikt: 2635
+354. Virksomhedsnavn: KU - Nørre Campus | Email: bio@bio.ku.dk | Telefon: 35323710.0 | Postdistrikt: 2100
+355. Virksomhedsnavn: KU - Nørre Campus | Email: bio@bio.ku.dk | Telefon: 35323710.0 | Postdistrikt: 2100
+356. Virksomhedsnavn: KØBENHAVNS EL-LØSNING ApS | Email: ellosning@gmail.com | Telefon: 52305080.0 | Postdistrikt: 2770
+357. Virksomhedsnavn: Københavns El-Service ApS - Hillerød | Email: el@kbh-el-service.dk | Telefon: 26237988.0 | Postdistrikt: 3400
+358. Virksomhedsnavn: Københavns El-Service ApS - Hillerød | Email: el@kbh-el-service.dk | Telefon: 26237988.0 | Postdistrikt: 3400
+359. Virksomhedsnavn: Køge Hospital Project Team I/S | Email: admin@koegehpt.dk | Telefon: 53732066.0 | Postdistrikt: 4600
+360. Virksomhedsnavn: Køge Hospital Project Team I/S | Email: admin@koegehpt.dk | Telefon: 53732066.0 | Postdistrikt: 4600
+361. Virksomhedsnavn: LABOTEK A/S | Email: info@labotek.dk | Telefon: 48218411.0 | Postdistrikt: 3600
+362. Virksomhedsnavn: LABOTEK A/S | Email: info@labotek.dk | Telefon: 48218411.0 | Postdistrikt: 3600
+363. Virksomhedsnavn: Lau Installation | Email: thomas.1982@hotmail.com | Telefon: 22750221.0 | Postdistrikt: 3230
+364. Virksomhedsnavn: Lau Installation | Email: thomas.1982@hotmail.com | Telefon: 22750221.0 | Postdistrikt: 3230
+365. Virksomhedsnavn: LAYBOURN EL A/S | Email: lay@laybourn-el.dk | Telefon: 43737600.0 | Postdistrikt: 2635
+366. Virksomhedsnavn: Leif Nielsen A/S - Liseleje afd. (Tidl. Pro-ELinstallation A/S) | Email: info@lnas.dk | Telefon: 29606665.0 | Postdistrikt: 3360
+367. Virksomhedsnavn: Leif Nielsen A/S - Liseleje afd. (Tidl. Pro-ELinstallation A/S) | Email: info@lnas.dk | Telefon: 29606665.0 | Postdistrikt: 3360
+368. Virksomhedsnavn: LELECTRIC A/S | Email: lars@lelectric.dk | Telefon: 70204231.0 | Postdistrikt: 3520
+369. Virksomhedsnavn: LELECTRIC A/S | Email: lars@lelectric.dk | Telefon: 70204231.0 | Postdistrikt: 3520
+370. Virksomhedsnavn: LF EL-TEKNIQ ApS | Email: bsh@lf-el.dk | Telefon: 70220922.0 | Postdistrikt: 4880
+371. Virksomhedsnavn: LH-Elteknik ApS | Email: info@lhtek.dk | Telefon: 52402050.0 | Postdistrikt: 2600
+372. Virksomhedsnavn: LH-Elteknik ApS | Email: info@lhtek.dk | Telefon: 52402050.0 | Postdistrikt: 2600
+373. Virksomhedsnavn: LH-ELTEKNIK ApS | Email: lh@lhtek.dk | Telefon: 52402050.0 | Postdistrikt: 4550
+374. Virksomhedsnavn: LH-ELTEKNIK ApS | Email: lh@lhtek.dk | Telefon: 52402050.0 | Postdistrikt: 4550
+375. Virksomhedsnavn: LHG EL ApS | Email: lh@lhgruppendk.dk | Postdistrikt: 2610
+376. Virksomhedsnavn: LHG EL ApS | Email: lh@lhgruppendk.dk | Postdistrikt: 2610
+377. Virksomhedsnavn: Lunding El-installation ApS | Email: ole@lunding.dk | Telefon: 46481142.0 | Postdistrikt: 4000
+378. Virksomhedsnavn: Lunding El-installation ApS | Email: ole@lunding.dk | Telefon: 46481142.0 | Postdistrikt: 4000
+379. Virksomhedsnavn: LYDERS & SVEND G A/S | Email: el@lyders-svend-g.dk | Telefon: 38331552.0 | Postdistrikt: 2610
+380. Virksomhedsnavn: LYDERS & SVEND G A/S | Email: el@lyders-svend-g.dk | Telefon: 38331552.0 | Postdistrikt: 2610
+381. Virksomhedsnavn: Lyngby El-Team v/Tim Madsen | Email: lyngbyelteam@email.dk | Telefon: 40204505.0 | Postdistrikt: 2800
+382. Virksomhedsnavn: Lyngby El-Team v/Tim Madsen | Email: lyngbyelteam@email.dk | Telefon: 40204505.0 | Postdistrikt: 2800
+383. Virksomhedsnavn: Lystberg El-Teknik ApS | Email: kj@lystberg.dk | Telefon: 20700320.0 | Postdistrikt: 2730
+384. Virksomhedsnavn: Lystberg El-Teknik ApS | Email: kj@lystberg.dk | Telefon: 20700320.0 | Postdistrikt: 2730
+385. Virksomhedsnavn: LØVENKJÆR A/S | Email: info@loevenkjaer.as | Telefon: 32572525.0 | Postdistrikt: 2150
+386. Virksomhedsnavn: LØVENKJÆR A/S | Email: info@loevenkjaer.as | Telefon: 32572525.0 | Postdistrikt: 2150
+387. Virksomhedsnavn: MARIELYST EL ApS | Email: LP@marielyst-el.dk | Telefon: 29470587.0 | Postdistrikt: 4873
+388. Virksomhedsnavn: MC Service. | Email: mathiasdegn@yahoo.dk | Telefon: 50826890.0 | Postdistrikt: 4173
+389. Virksomhedsnavn: MC Service. | Email: mathiasdegn@yahoo.dk | Telefon: 50826890.0 | Postdistrikt: 4173
+390. Virksomhedsnavn: MEISNER ApS | Email: post@meisneraps.dk | Telefon: 47339393.0 | Postdistrikt: 3550
+391. Virksomhedsnavn: MEISNER ApS | Email: post@meisneraps.dk | Telefon: 47339393.0 | Postdistrikt: 3550
+392. Virksomhedsnavn: MH Elektric A/S | Email: kontakt@mh-elektric.dk | Postdistrikt: 2730
+393. Virksomhedsnavn: MH Elektric A/S | Email: kontakt@mh-elektric.dk | Postdistrikt: 2730
+394. Virksomhedsnavn: MH Elektric A/S | Email: kontakt@mh-elektric.dk | Postdistrikt: 2791
+395. Virksomhedsnavn: Mico-Elektrikeren v/Michael Kyed | Email: mico@pc.dk | Telefon: 46789840.0 | Postdistrikt: 4040
+396. Virksomhedsnavn: Multi-Tech A/S Holbæk | Email: nj@multi-tech.dk | Telefon: 59441400.0 | Postdistrikt: 4300
+397. Virksomhedsnavn: Multi-Tech A/S Holbæk | Email: nj@multi-tech.dk | Telefon: 59441400.0 | Postdistrikt: 4300
+398. Virksomhedsnavn: Multi-Tech A/S Sorø | Email: nj@multi-tech.dk | Telefon: 59504004.0 | Postdistrikt: 4180
+399. Virksomhedsnavn: Multi-Tech A/S Sorø | Email: nj@multi-tech.dk | Telefon: 59504004.0 | Postdistrikt: 4180
+400. Virksomhedsnavn: MX Eventudlejning I/S | Email: mail@mxeventudlejning.dk | Postdistrikt: 2600
+401. Virksomhedsnavn: MX Eventudlejning I/S | Email: mail@mxeventudlejning.dk | Postdistrikt: 2600
+402. Virksomhedsnavn: NK el-service ApS | Email: martin@kolbach.dk | Telefon: 26242108.0 | Postdistrikt: 3650
+403. Virksomhedsnavn: NK el-service ApS | Email: martin@kolbach.dk | Telefon: 26242108.0 | Postdistrikt: 3650
+404. Virksomhedsnavn: NLMK DANSTEEL A/S | Email: tom@dansteel.dk | Telefon: 47770333.0 | Postdistrikt: 3300
+405. Virksomhedsnavn: NLMK DANSTEEL A/S | Email: tom@dansteel.dk | Telefon: 47770333.0 | Postdistrikt: 3300
+406. Virksomhedsnavn: N. NØHR EL-SERVICE V/KIM RASMUSSEN | Email: info@noehr-elservice.dk | Telefon: 70201740.0 | Postdistrikt: 2640
+407. Virksomhedsnavn: N. NØHR EL-SERVICE V/KIM RASMUSSEN | Email: info@noehr-elservice.dk | Telefon: 70201740.0 | Postdistrikt: 2640
+408. Virksomhedsnavn: Nordens El ApS | Email: info@nordensel.dk | Telefon: 44226227.0 | Postdistrikt: 3000
+409. Virksomhedsnavn: Nordens Installation ApS | Email: info@nordens-installation.dk | Telefon: 70707794.0 | Postdistrikt: 2610
+410. Virksomhedsnavn: Nordens Installation ApS | Email: info@nordens-installation.dk | Telefon: 70707794.0 | Postdistrikt: 2610
+411. Virksomhedsnavn: NORDIC SUGAR A/S Nakskov | Email: nakskov.sugar@nordicsugar.com | Telefon: 54914600.0 | Postdistrikt: 4900
+412. Virksomhedsnavn: NORDIC SUGAR A/S Nakskov | Email: nakskov.sugar@nordicsugar.com | Telefon: 54914600.0 | Postdistrikt: 4900
+413. Virksomhedsnavn: NORDKYSTENS EL OG DATA TEKNIK ApS | Email: hg@nordkystens-el.dk | Telefon: 48288814.0 | Postdistrikt: 3200
+414. Virksomhedsnavn: NORDKYSTENS EL OG DATA TEKNIK ApS | Email: hg@nordkystens-el.dk | Telefon: 48288814.0 | Postdistrikt: 3200
+415. Virksomhedsnavn: Nordomatic A/S | Email: info@nordomatic.dk | Telefon: 97132688.0 | Postdistrikt: 2605
+416. Virksomhedsnavn: Nordomatic A/S | Email: info@nordomatic.dk | Telefon: 97132688.0 | Postdistrikt: 2605
+417. Virksomhedsnavn: Nova Electric ApS | Email: micho_momo@hotmail.com | Postdistrikt: 1559
+418. Virksomhedsnavn: Nova Electric ApS | Email: micho_momo@hotmail.com | Postdistrikt: 1559
+419. Virksomhedsnavn: NOVAFOS A/S | Email: novafos@novafos.dk | Telefon: 44208000.0 | Postdistrikt: 3460
+420. Virksomhedsnavn: NOVAFOS A/S | Email: novafos@novafos.dk | Telefon: 44208000.0 | Postdistrikt: 3460
+421. Virksomhedsnavn: NYBORG HANSEN ApS | Email: mail@knh-el.dk | Postdistrikt: 3730
+422. Virksomhedsnavn: NYBORG HANSEN ApS | Email: mail@knh-el.dk | Postdistrikt: 3730
+423. Virksomhedsnavn: Nykøbing F. Sygehus | Email: post@cnf.stam.dk | Telefon: 54885488.0 | Postdistrikt: 4800
+424. Virksomhedsnavn: Nykøbing F. Sygehus | Email: post@cnf.stam.dk | Telefon: 54885488.0 | Postdistrikt: 4800
+425. Virksomhedsnavn: NYT-EL APS | Email: nyt-el@mail.dk | Telefon: 38798514.0 | Postdistrikt: 2610
+426. Virksomhedsnavn: NYT-EL APS | Email: nyt-el@mail.dk | Telefon: 38798514.0 | Postdistrikt: 2610
+427. Virksomhedsnavn: Odsherred el og varmepumper | Email: Elogvarmepumper@gmail.com | Postdistrikt: 4573
+428. Virksomhedsnavn: Odsherred el og varmepumper | Email: Elogvarmepumper@gmail.com | Postdistrikt: 4573
+429. Virksomhedsnavn: O&J Comfort A/S | Email: kontakt@oj-comfort.dk | Telefon: 75151055.0 | Postdistrikt: 2670
+430. Virksomhedsnavn: O&J Comfort A/S | Email: kontakt@oj-comfort.dk | Telefon: 75151055.0 | Postdistrikt: 2670
+431. Virksomhedsnavn: OSTERKRÜGER ELECTRIC A/S | Email: info@osterkruger-el.dk | Telefon: 44664171.0 | Postdistrikt: 2750
+432. Virksomhedsnavn: OSTERKRÜGER ELECTRIC A/S | Email: info@osterkruger-el.dk | Telefon: 44664171.0 | Postdistrikt: 2750
+433. Virksomhedsnavn: OTIS A/S | Email: otis.dk@otis.com | Telefon: 44888999.0 | Postdistrikt: 2730
+434. Virksomhedsnavn: OTIS A/S | Email: otis.dk@otis.com | Telefon: 44888999.0 | Postdistrikt: 2730
+435. Virksomhedsnavn: PER LAUERSEN Electric ApS | Email: lauersen@tdcadsl.dk | Telefon: 40150527.0 | Postdistrikt: 3490
+436. Virksomhedsnavn: PLANDENT A/S | Email: plandent@plandent.dk | Postdistrikt: 2625
+437. Virksomhedsnavn: PLANDENT A/S | Email: plandent@plandent.dk | Postdistrikt: 2625
+438. Virksomhedsnavn: PN El & Teknik v/Peter Ole Nielsen | Email: peter@pn-el.dk | Telefon: 46191812.0 | Postdistrikt: 4621
+439. Virksomhedsnavn: PN El & Teknik v/Peter Ole Nielsen | Email: peter@pn-el.dk | Telefon: 46191812.0 | Postdistrikt: 4621
+440. Virksomhedsnavn: Poul Sejr Nielsen El | Email: mg@psn.dk | Telefon: 45815577.0 | Postdistrikt: 4700
+441. Virksomhedsnavn: Poul Sejr Nielsen El | Email: mg@psn.dk | Telefon: 45815577.0 | Postdistrikt: 4700
+442. Virksomhedsnavn: PROELECTRIC ApS | Email: hjs@proelectric.dk | Telefon: 40366999.0 | Postdistrikt: 2500
+443. Virksomhedsnavn: PROELECTRIC ApS | Email: hjs@proelectric.dk | Telefon: 40366999.0 | Postdistrikt: 2500
+444. Virksomhedsnavn: Projekt A/S | Email: projektmail.dk@gmail.com | Telefon: 53531419.0 | Postdistrikt: 2610
+445. Virksomhedsnavn: Projekt A/S | Email: projektmail.dk@gmail.com | Telefon: 53531419.0 | Postdistrikt: 2610
+446. Virksomhedsnavn: P. STRØM ApS | Email: el-stroem@el-stroem.dk | Postdistrikt: 2650
+447. Virksomhedsnavn: P. STRØM ApS | Email: el-stroem@el-stroem.dk | Postdistrikt: 2650
+448. Virksomhedsnavn: Rask El Service ApS | Email: ur@rask-el.dk | Telefon: 54850100.0 | Postdistrikt: 4800
+449. Virksomhedsnavn: Rask El Service ApS | Email: ur@rask-el.dk | Telefon: 54850100.0 | Postdistrikt: 4800
+450. Virksomhedsnavn: RD El-Teknik ApS | Email: rene@remaelservice.dk | Postdistrikt: 2660
+451. Virksomhedsnavn: REEL INSTALLATION ApS | Email: ohf@reel-installation.dk | Postdistrikt: 2650
+452. Virksomhedsnavn: REIMER+ ApS | Email: hr@ec-el.dk | Telefon: 53813333.0 | Postdistrikt: 4581
+453. Virksomhedsnavn: REIMER+ ApS | Email: hr@ec-el.dk | Telefon: 53813333.0 | Postdistrikt: 4581
+454. Virksomhedsnavn: Ren EL-Teknik ApS | Email: skjershedes@gmail.com | Telefon: 22557111.0 | Postdistrikt: 2400
+455. Virksomhedsnavn: Ren EL-Teknik ApS | Email: skjershedes@gmail.com | Telefon: 22557111.0 | Postdistrikt: 2400
+456. Virksomhedsnavn: REPTO A/S | Email: marklandgren@hotmail.com | Telefon: 23741202.0 | Postdistrikt: 3500
+457. Virksomhedsnavn: REPTO A/S | Email: marklandgren@hotmail.com | Telefon: 23741202.0 | Postdistrikt: 3500
+458. Virksomhedsnavn: Richard Stanbury | Email: richard@stanbury.dk | Postdistrikt: 4000
+459. Virksomhedsnavn: RISLØV EL A/S | Email: stikkontakt@risloev.dk | Telefon: 35251570.0 | Postdistrikt: 2100
+460. Virksomhedsnavn: RISLØV EL A/S | Email: stikkontakt@risloev.dk | Telefon: 35251570.0 | Postdistrikt: 2100
+461. Virksomhedsnavn: ROSKILDE FJORDENS EL A/S | Email: fj@fj-el.dk | Telefon: 46787879.0 | Postdistrikt: 4000
+462. Virksomhedsnavn: ROSKILDE FJORDENS EL A/S | Email: fj@fj-el.dk | Telefon: 46787879.0 | Postdistrikt: 4000
+463. Virksomhedsnavn: Roskilde Universitet | Email: regnskabsservice@ruc.dk | Telefon: 46742000.0 | Postdistrikt: 4000
+464. Virksomhedsnavn: Roskilde Universitet | Email: regnskabsservice@ruc.dk | Telefon: 46742000.0 | Postdistrikt: 4000
+465. Virksomhedsnavn: RO´S TEKNIK ApS | Email: info@ros-teknik.dk | Telefon: 32177546.0 | Postdistrikt: 4000
+466. Virksomhedsnavn: RO´S TEKNIK ApS | Email: info@ros-teknik.dk | Telefon: 32177546.0 | Postdistrikt: 4000
+467. Virksomhedsnavn: SAK-ELECTRIC A/S | Email: sakel@sakel.dk | Telefon: 28692869.0 | Postdistrikt: 2300
+468. Virksomhedsnavn: SAK-ELECTRIC A/S | Email: sakel@sakel.dk | Telefon: 28692869.0 | Postdistrikt: 2300
+469. Virksomhedsnavn: SCANDERA ApS | Email: søren@scandera.dk | Telefon: 40437559.0 | Postdistrikt: 4600
+470. Virksomhedsnavn: SCANDERA ApS | Email: søren@scandera.dk | Telefon: 40437559.0 | Postdistrikt: 4600
+471. Virksomhedsnavn: Scheibel El & Sikring A/S | Email: info@nyalarm.dk | Postdistrikt: 4700
+472. Virksomhedsnavn: Selskabet af 17. december 2013 ApS | Email: mh@jh-vvs.dk | Telefon: 44481449.0 | Postdistrikt: 3500
+473. Virksomhedsnavn: Selskabet af 17. december 2013 ApS | Email: mh@jh-vvs.dk | Telefon: 44481449.0 | Postdistrikt: 3500
+474. Virksomhedsnavn: SFA EL & TEKNIK ApS | Email: sa@sfa-el.dk | Postdistrikt: 2770
+475. Virksomhedsnavn: SIEMENS A/S | Email: post.dk@siemens.com | Telefon: 44774477.0 | Postdistrikt: 2750
+476. Virksomhedsnavn: SIF Gruppen A/S, Hillerød | Email: sif@sif.dk | Telefon: 39750750.0 | Postdistrikt: 3400
+477. Virksomhedsnavn: SIF Gruppen A/S, Hillerød | Email: sif@sif.dk | Telefon: 39750750.0 | Postdistrikt: 3400
+478. Virksomhedsnavn: SIF Gruppen A/S, Næstved | Email: sif@sif.dk | Telefon: 39750750.0 | Postdistrikt: 4700
+479. Virksomhedsnavn: SIF Gruppen A/S, Næstved | Email: sif@sif.dk | Telefon: 39750750.0 | Postdistrikt: 4700
+480. Virksomhedsnavn: SIF GRUPPEN A/S, Søborg | Email: sif@sif.dk | Telefon: 39750750.0 | Postdistrikt: 2860
+481. Virksomhedsnavn: SIF GRUPPEN A/S, Søborg | Email: sif@sif.dk | Telefon: 39750750.0 | Postdistrikt: 2860
+482. Virksomhedsnavn: simon duus el ApS | Email: kontakt@softicekongen.dk | Telefon: 42420791.0 | Postdistrikt: 1303
+483. Virksomhedsnavn: simon duus el ApS | Email: kontakt@softicekongen.dk | Telefon: 42420791.0 | Postdistrikt: 1303
+484. Virksomhedsnavn: Simpel | Email: simpel4450@gmail.com | Postdistrikt: 4450
+485. Virksomhedsnavn: Simpel | Email: simpel4450@gmail.com | Postdistrikt: 4450
+486. Virksomhedsnavn: SK El-Installation ApS | Email: sk@bygogel.dk | Telefon: 26137640.0 | Postdistrikt: 2750
+487. Virksomhedsnavn: SK El-Installation ApS | Email: sk@bygogel.dk | Telefon: 26137640.0 | Postdistrikt: 2750
+488. Virksomhedsnavn: Slots- og Kulturstyrelsen | Email: post@slks.dk | Telefon: 33954200.0 | Postdistrikt: 1611
+489. Virksomhedsnavn: Slots- og Kulturstyrelsen | Email: post@slks.dk | Telefon: 33954200.0 | Postdistrikt: 1611
+490. Virksomhedsnavn: SMARTTEC NORDIC A/S | Email: info@peterjordan.dk | Telefon: 45936262.0 | Postdistrikt: 2630
+491. Virksomhedsnavn: SMARTTEC NORDIC A/S | Email: info@peterjordan.dk | Telefon: 45936262.0 | Postdistrikt: 2630
+492. Virksomhedsnavn: Soboh El v/Oussama Soboh | Email: jonas73@sol.dk | Telefon: 22748929.0 | Postdistrikt: 2650
+493. Virksomhedsnavn: Sommer Electric ApS | Email: ks@bs-el.dk | Telefon: 40538333.0 | Postdistrikt: 2791
+494. Virksomhedsnavn: Sommer Electric ApS | Email: ks@bs-el.dk | Telefon: 40538333.0 | Postdistrikt: 2791
+495. Virksomhedsnavn: SPOT INSTALLATION A/S | Email: mk@spotinstallation.dk | Telefon: 35433442.0 | Postdistrikt: 2300
+496. Virksomhedsnavn: SPOT INSTALLATION A/S | Email: mk@spotinstallation.dk | Telefon: 35433442.0 | Postdistrikt: 2300
+497. Virksomhedsnavn: Standard System Engineering Denmark, Filial af Standard System Engineering S.r.l., Italien | Email: loredana.spallacci@standardse.it | Telefon: 31177249.0 | Postdistrikt: 1553
+498. Virksomhedsnavn: Standard System Engineering Denmark, Filial af Standard System Engineering S.r.l., Italien | Email: loredana.spallacci@standardse.it | Telefon: 31177249.0 | Postdistrikt: 1553
+499. Virksomhedsnavn: STENBÆK ANDERSEN EL-CENTER ApS | Email: info@stenbaekandersen-el-center.dk | Telefon: 46404490.0 | Postdistrikt: 4070
+500. Virksomhedsnavn: STRYHN ELECTRIC A/S | Email: stryhn@stryhn.dk | Telefon: 33311264.0 | Postdistrikt: 1818
+501. Virksomhedsnavn: STRYHN ELECTRIC A/S | Email: stryhn@stryhn.dk | Telefon: 33311264.0 | Postdistrikt: 1818
+502. Virksomhedsnavn: Svend Mogensen's Eftf. A/S | Email: rbp@sme-el.dk | Telefon: 55810326.0 | Postdistrikt: 4780
+503. Virksomhedsnavn: SW EL ApS | Email: info@swel.dk | Telefon: 61657747.0 | Postdistrikt: 2100
+504. Virksomhedsnavn: SW EL ApS | Email: info@swel.dk | Telefon: 61657747.0 | Postdistrikt: 2100
+505. Virksomhedsnavn: Sydhavs Elektrikeren | Email: mail@sydhavselektrikeren.dk | Postdistrikt: 4800
+506. Virksomhedsnavn: Sydhavs Elektrikeren | Email: mail@sydhavselektrikeren.dk | Postdistrikt: 4800
+507. Virksomhedsnavn: SYDKYSTENS EL-FORRETNING A/S | Email: sydkystens-el@sydkystens-el.dk | Telefon: 49132773.0 | Postdistrikt: 3060
+508. Virksomhedsnavn: TB-EL ApS | Email: info@dbelektriker.dk | Telefon: 53644815.0 | Postdistrikt: 2500
+509. Virksomhedsnavn: Tech Partner ApS | Email: tech-partner@tech-partner.dk | Telefon: 70505707.0 | Postdistrikt: 2630
+510. Virksomhedsnavn: Tech Partner ApS | Email: tech-partner@tech-partner.dk | Telefon: 70505707.0 | Postdistrikt: 2630
+511. Virksomhedsnavn: TECO Brand & Sikring A/S | Email: lg@tele-control.dk | Postdistrikt: 3550
+512. Virksomhedsnavn: Teknisk Installation ApS | Email: regnskab@elektrikerservice.dk | Postdistrikt: 3400
+513. Virksomhedsnavn: Teknisk Installation ApS | Email: regnskab@elektrikerservice.dk | Postdistrikt: 3400
+514. Virksomhedsnavn: Telesikring - A/S Nakskov afd | Email: info@telesikring.dk | Postdistrikt: 4900
+515. Virksomhedsnavn: Telesikring - A/S Nakskov afd | Email: info@telesikring.dk | Postdistrikt: 4900
+516. Virksomhedsnavn: TermoVision A/S | Email: pn@termovision.dk | Telefon: 60654082.0 | Postdistrikt: 2720
+517. Virksomhedsnavn: TermoVision A/S | Email: pn@termovision.dk | Telefon: 60654082.0 | Postdistrikt: 2720
+518. Virksomhedsnavn: THOMA EL ApS | Email: ms@thoma-el.dk | Telefon: 50806010.0 | Postdistrikt: 2605
+519. Virksomhedsnavn: T.J. TRANSMISSION A/S | Email: bodil@tj-transmission.dk | Telefon: 38796843.0 | Postdistrikt: 2000
+520. Virksomhedsnavn: T.J. TRANSMISSION A/S | Email: bodil@tj-transmission.dk | Telefon: 38796843.0 | Postdistrikt: 2000
+521. Virksomhedsnavn: Toft Installation  ApS | Email: ct@toftinstallation.dk | Postdistrikt: 2650
+522. Virksomhedsnavn: Toft Installation  ApS | Email: ct@toftinstallation.dk | Postdistrikt: 2650
+523. Virksomhedsnavn: TOP EL-TEKNIK ApS | Email: info@topelteknik.dk | Telefon: 30507030.0 | Postdistrikt: 2300
+524. Virksomhedsnavn: TOP EL-TEKNIK ApS | Email: info@topelteknik.dk | Telefon: 30507030.0 | Postdistrikt: 2300
+525. Virksomhedsnavn: TORPE EL ApS | Email: at@torpeel.dk | Telefon: 43532770.0 | Postdistrikt: 2690
+526. Virksomhedsnavn: TPA solutions ApS | Email: jm@ipa.dk | Telefon: 26848080.0 | Postdistrikt: 4100
+527. Virksomhedsnavn: TPA solutions ApS | Email: jm@ipa.dk | Telefon: 26848080.0 | Postdistrikt: 4100
+528. Virksomhedsnavn: Trebbien Electric ApS | Email: t-el@t-el.dk | Telefon: 43434114.0 | Postdistrikt: 2605
+529. Virksomhedsnavn: Trebbien Electric ApS | Email: t-el@t-el.dk | Telefon: 43434114.0 | Postdistrikt: 2605
+530. Virksomhedsnavn: TS Byg og El ApS | Email: ts-tbyg@outlook.dk | Postdistrikt: 2000
+531. Virksomhedsnavn: TS Byg og El ApS | Email: ts-tbyg@outlook.dk | Postdistrikt: 2000
+532. Virksomhedsnavn: TUEGAARD EL ApS | Email: mail@tuegaard-el.dk | Telefon: 22449810.0 | Postdistrikt: 2730
+533. Virksomhedsnavn: UGGERLY INSTALLATION A/S | Email: uggerly@uggerly.dk | Telefon: 43433776.0 | Postdistrikt: 2600
+534. Virksomhedsnavn: UGGERLY INSTALLATION A/S | Email: uggerly@uggerly.dk | Telefon: 43433776.0 | Postdistrikt: 2600
+535. Virksomhedsnavn: URBAN ELECTRIC ApS | Email: martin@urbanelectric.dk | Postdistrikt: 2860
+536. Virksomhedsnavn: Usserødværket | Email: norfors@norfors.dk | Telefon: 45160500.0 | Postdistrikt: 2970
+537. Virksomhedsnavn: Usserødværket | Email: norfors@norfors.dk | Telefon: 45160500.0 | Postdistrikt: 2970
+538. Virksomhedsnavn: Vedsmand El | Email: Emilvedsmand@live.dk | Telefon: 28309535.0 | Postdistrikt: 2400
+539. Virksomhedsnavn: Vedsmand El | Email: Emilvedsmand@live.dk | Telefon: 28309535.0 | Postdistrikt: 2400
+540. Virksomhedsnavn: VELT ApS | Email: info@velt.dk | Telefon: 31404411.0 | Postdistrikt: 2720
+541. Virksomhedsnavn: VELT ApS | Email: info@velt.dk | Telefon: 31404411.0 | Postdistrikt: 2720
+542. Virksomhedsnavn: VIRUM INSTALLATION ApS | Email: info@virum-installation.dk | Telefon: 45856099.0 | Postdistrikt: 2850
+543. Virksomhedsnavn: WeCon A/S | Email: kontakt@wecon.dk | Telefon: 70301013.0 | Postdistrikt: 2690
+544. Virksomhedsnavn: WERTHS EL ApS | Email: el@werth.dk | Telefon: 59510956.0 | Postdistrikt: 4400
+545. Virksomhedsnavn: Wibholm Aut. El-installatør | Email: peter@wibholmel.dk | Telefon: 20612069.0 | Postdistrikt: 4000
+546. Virksomhedsnavn: Wiscom ApS | Email: SA-Installation@outlook.dk | Postdistrikt: 3060
+547. Virksomhedsnavn: W JOHANSEN HAVDRUP A/S | Email: wjohansen@havdrup.dk | Telefon: 46185010.0 | Postdistrikt: 4622
+548. Virksomhedsnavn: ØBRO ELEKTRIC ApS | Email: isaak@oebroelektric.dk | Telefon: 35436686.0 | Postdistrikt: 2100
+549. Virksomhedsnavn: ØBRO ELEKTRIC ApS | Email: isaak@oebroelektric.dk | Telefon: 35436686.0 | Postdistrikt: 2100
+550. Virksomhedsnavn: Aakjær El-Service | Email: info@aakjaer-el.dk | Telefon: 55454647.0 | Postdistrikt: 4250
